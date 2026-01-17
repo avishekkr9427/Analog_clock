@@ -1,0 +1,104 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(90deg, rgb(255, 91, 3), rgb(200, 200, 200));
+  color: white;
+  font-family: "Courier New", monospace;
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  border: 12px solid #ffffff;
+  border-radius: 50%;
+  position: relative;
+  background-image: url(sung-jinwoo-amoled-3840x2160-15859.jpg);
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 0 30px 30px rgb(0, 0, 0);
+}
+
+/* Numbers */
+.clock span {
+  position: absolute;
+  color: white;
+  font-size: 25px;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+}
+.clock span:nth-child(1) {
+  top: 30px;
+  left: 50%;
+} /* 12 */
+.clock span:nth-child(2) {
+  right: 15px;
+  top: 50%;
+} /* 3 */
+.clock span:nth-child(3) {
+  bottom: 15px;
+  left: 50%;
+} /* 6 */
+.clock span:nth-child(4) {
+  left: 30px;
+  top: 50%;
+} /* 9 */
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  border-radius: 4px;
+}
+
+#hour {
+  width: 10px;
+  height: 70px;
+  background-color: #0afd02;
+  transform: rotate(0deg);
+}
+
+#minute {
+  width: 6px;
+  height: 100px;
+  background-color: #0022ff;
+  transform: rotate(0deg);
+}
+
+#second {
+  width: 2px;
+  height: 120px;
+  background-color: #ff0000; /* red-500 */
+  transform: rotate(0deg);
+}
+
+/* CENTER dot*/
+
+.center {
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* Digital clock */
+#digital {
+  border: 15px solid brown;
+  padding: 20px;
+  border-radius: 7px;
+  font-weight: bolder;
+  background: black;
+  margin-top: 20px;
+  font-size: 2rem;
+  font-family: monospace;
+  color: #0f0;
+  text-shadow: 0 0 10px #0f0;
+}
